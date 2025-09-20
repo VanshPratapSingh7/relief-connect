@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReliefConnect - Request Help</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon"><i data-lucide="heart-handshake"></i></div>
+      <span>ReliefConnect</span>
+    </div>
+    <a href="index.html" class="btn btn-ghost">⬅ Back</a>
+  </header>
+
+  <section>
+    <h2>Submit Your Request</h2>
+    <form id="victimForm">
+      <div>
+        <label class="required" for="name">Full Name</label>
+        <input type="text" id="name" required placeholder="Enter your full name">
+      </div>
+      <div>
+        <label class="required" for="location">Location</label>
+        <input type="text" id="location" required placeholder="Enter your location">
+      </div>
+      <div>
+        <label for="contact">Contact Number</label>
+        <input type="text" id="contact" placeholder="Phone number">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter email">
+      </div>
+      <div>
+        <label>Family Members</label>
+        <div id="familyContainer"></div>
+        <button type="button" id="addMemberBtn" class="btn btn-ghost">+ Add Family Member</button>
+      </div>
+      <div>
+        <label>Persons to be Rescued</label>
+        <input type="number" id="personsToRescue" placeholder="Enter number of persons">
+      </div>
+      <div>
+        <label class="required">Need Type</label>
+        <div class="options-row">
+          <label><input type="radio" name="need" value="Food"> Food</label>
+          <label><input type="radio" name="need" value="Water"> Water</label>
+          <label><input type="radio" name="need" value="Shelter"> Shelter</label>
+          <label><input type="radio" name="need" value="Medical"> Medical</label>
+        </div>
+      </div>
+      <div>
+        <label class="required">Priority</label>
+        <div class="options-row">
+          <label><input type="radio" name="priority" value="Critical"> Critical</label>
+          <label><input type="radio" name="priority" value="High"> High</label>
+          <label><input type="radio" name="priority" value="Medium"> Medium</label>
+          <label><input type="radio" name="priority" value="Low"> Low</label>
+        </div>
+      </div>
+      <div>
+        <label>Lost Documents</label>
+        <div class="options-row">
+          <label><input type="checkbox" name="documents" value="Aadhaar"> Aadhaar</label>
+          <label><input type="checkbox" name="documents" value="Ration Card"> Ration Card</label>
+          <label><input type="checkbox" name="documents" value="Property Papers"> Property Papers</label>
+          <label><input type="checkbox" name="documents" value="Other"> Other</label>
+        </div>
+      </div>
+      <div>
+        <label for="aadhaar">Aadhaar</label>
+        <input type="text" id="aadhaar" placeholder="Enter Aadhaar number">
+      </div>
+      <div>
+        <label class="required">Preferred Language</label>
+        <div class="options-row">
+          <label><input type="radio" name="language" value="English"> English</label>
+          <label><input type="radio" name="language" value="Hindi"> Hindi</label>
+          <label><input type="radio" name="language" value="Tamil"> Tamil</label>
+          <label><input type="radio" name="language" value="Bengali"> Bengali</label>
+          <label><input type="radio" name="language" value="Telugu"> Telugu</label>
+          <label><input type="radio" name="language" value="Punjabi"> Punjabi</label>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Request</button>
+    </form>
+  </section>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script type="module" src="script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
